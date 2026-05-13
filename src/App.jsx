@@ -5,7 +5,7 @@ import Trustedby from './components/trustedby'
 import Services from './components/Services'
 import Ourwork from './components/Ourwork'
 import Teams from './components/Teams'
-import Contactus from './components/contactus'
+import Contactus from './components/Contactus'
 import { Toaster } from 'react-hot-toast'
 import Footer from './components/Footer'
 
